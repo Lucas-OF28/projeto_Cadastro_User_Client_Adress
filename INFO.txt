@@ -1,0 +1,19 @@
+INFO - Mini Sistema de Cadastro de Clientes e Endereços
+
+Existem duas maneiras de utilizar o sistema:
+
+1) Usando um banco pré-populado:
+   - Clique no botão "Configurações" na tela principal.
+   - Selecione a opção "Importar Banco (JSON)".
+   - Escolha um arquivo JSON contendo os dados do banco.
+   - Um exemplo pode ser encontrando no seguinte arquivo ProjetoJavascript\assets\data -> dbExemplo.json
+   - O sistema carregará todos os usuários, clientes e endereços presentes no arquivo.
+   - Você poderá visualizar, cadastrar novos registros ou excluir existentes.
+   - Ao final, é possível exportar o banco atualizado usando "Exportar Banco (JSON)" no mesmo menu de Configurações.
+
+2) Criando um usuário e preenchendo os dados manualmente:
+   - Na tela de login, cadastre um novo usuário (não pode existir outro usuário com o mesmo nome).
+   - Após o login, vá preenchendo os clientes e endereços manualmente.
+   - Para endereços, cada cliente pode ter múltiplos
+   - Novamente, você poderá exportar o banco a qualquer momento através do menu "Configurações".
+

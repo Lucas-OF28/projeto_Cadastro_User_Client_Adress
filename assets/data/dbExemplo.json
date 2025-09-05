@@ -1,0 +1,16 @@
+{
+    "usuarios": [
+      { "id": 1, "username": "admin", "senha": "123456" },
+      { "id": 2, "username": "usuario1", "senha": "senha123" }
+    ],
+    "clientes": [
+      { "id": 1, "nome": "Lucas Orestes", "cpf": "123.456.789-00", "dataNascimento": "1997-01-15", "telefone": "(11) 1111-1111", "celular": "(11) 99999-1111" },
+      { "id": 2, "nome": "Maria Silva", "cpf": "987.654.321-00", "dataNascimento": "1990-06-20", "telefone": "(21) 2222-2222", "celular": "(21) 98888-2222" }
+    ],
+    "enderecos": [
+      { "id": 1, "cep": "01001-000", "rua": "Rua A", "bairro": "Centro", "cidade": "São Paulo", "estado": "SP", "pais": "Brasil", "clienteId": 1, "principal": true },
+      { "id": 2, "cep": "01002-000", "rua": "Rua B", "bairro": "Centro", "cidade": "São Paulo", "estado": "SP", "pais": "Brasil", "clienteId": 1, "principal": false },
+      { "id": 3, "cep": "20010-000", "rua": "Rua C", "bairro": "Copacabana", "cidade": "Rio de Janeiro", "estado": "RJ", "pais": "Brasil", "clienteId": 2, "principal": true }
+    ]
+  }
+  
